@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Portfolio</title>
+</head>
+
+<body>
+
+<h1>My Portfolio</h1>
+<image src="C:\Users\sansk\Downloads\WhatsApp Image 2026-08-30 at 19.33.14.jpeg" width="200" height="200">
+<h2>Hello Everyone!</h2>
+
+<p>
+My name is Sanskriti Gaidhane. I am a first-year B.Tech CSE student.
+I am interested in learning coding and technology.
+</p>
+
+<hr>
+
+<h2>About Me</h2>
+
+<p>
+I am a passionate and hardworking student who enjoys learning new things.
+I am currently learning C programming and HTML.
+</p>
+
+<h2>My Skills</h2>
+
+<ul>
+    <li>HTML</li>
+    <li>C Programming</li>
+    <li>Communication</li>
+    <li>Creative Thinking</li>
+</ul>
+
+<h2>Education</h2>
+
+<p>
+<b>SYMBIOSIS INSTITUTE OF TECHNOLOGY:</b>
+B.Tech in Computer Science and Engineering
+</p>
+
+<p>
+<b>SANSKAR VIDYA SAGAR:</b>
+Higher Secondary Education
+</p>
+
+<h2>My Hobbies</h2>
+
+<h3>My Achievements</h3>
+
+<table border="1" cellpadding="10">
+
+<tr>
+    <th>Achievement</th>
+    <th>Details</th>
+    <th>Grade</th>
+</tr>
+
+<tr>
+    <td>Certified Kathak Dancer</td>
+    <td>Completed Kathak Dance Certification</td>
+    <td>--</td>
+</tr>
+
+<tr>
+    <td>Elementary Drawing Examination</td>
+    <td>Passed Elementary Examination</td>
+    <td>A</td>
+</tr>
+
+<tr>
+    <td>Intermediate Drawing Examination</td>
+    <td>Passed Intermediate Examination</td>
+    <td>A</td>
+</tr>
+
+</table>
+
+<ul>
+    <li>Classical Dancing</li>
+    <li>Sketching</li>
+    <li>Making Portraits</li>
+</ul>
+
+<h2>Contact Me 9673323361</h2>
+
+<p>
+Email: sanskrutighaidhane13@gmail.com
+</p>
+
+<hr>
+
+<p>Thank you for visiting my portfolio!</p>
+
+</body>
+
+</html>
