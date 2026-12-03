@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School of Scholars</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f5fa;
+            margin: 0;
+            padding: 30px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        img {
+            width: 250px;
+            margin-top: 20px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        h2 {
+            color: #16435b;
+        }
+
+        nav a {
+            margin-right: 10px;
+            color: blue;
+        }
+
+        section {
+            margin-top: 35px;
+            padding-bottom: 20px;
+        }
+
+        hr {
+            margin: 20px 0;
+        }
+
+        .program {
+            margin: 35px 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e3edf4;
+            color: #16435b;
+        }
+
+        footer {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header>
+        <h1>SCHOOL OF SCHOLARS</h1>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT US</a>
+            <a href="#programs">PROGRAMS</a>
+            <a href="#fees">FEES STRUCTURE</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Home</h2>
+        <hr>
+
+        <p>
+            Welcome to School of Scholars! We provide quality CBSE education
+            focused on academic excellence, character building, sports,
+            and modern digital classrooms. Our aim is to empower students
+            to become confident and responsible global citizens.
+        </p>
+    </section>
+
+    <!-- About Us -->
+    <section id="about">
+        <h2>About Us</h2>
+        <hr>
+
+        <p>
+            Established with a rich legacy across Maharashtra,
+            School of Scholars is renowned for its child-centric
+            pedagogy and holistic development model.
+        </p>
+
+        <p>
+            We focus not only on high academic standards but also on
+            building moral values, scientific curiosity, and life skills
+            through experiential learning and well-equipped laboratories.
+        </p>
+    </section>
+
+    <!-- Programs Offered -->
+    <section id="programs">
+        <h2>Programs Offered</h2>
+        <hr>
+
+        <div class="program">
+            <h3>SOS Cubs</h3>
+            <b>Nursery to KG II</b>
+            <p>
+                Playway and activity-based learning focusing on
+                motor skills and phonics.
+            </p>
+        </div>
+
+        <div class="program">
+            <h3>Primary Wing</h3>
+            <b>Grade I to Grade V</b>
+            <p>
+                Foundational concepts, languages, basic mathematics,
+                and discovery labs.
+            </p>
+        </div>
+
+        <div class="program">
+            <h3>Secondary Wing</h3>
+            <b>Grade VI to Grade X</b>
+            <p>
+                CBSE curriculum with focus on science,
+                critical thinking, labs, and olympiads.
+            </p>
+        </div>
+    </section>
+
+    <!-- Fees Structure -->
+    <section id="fees">
+        <h2>Fees Structure</h2>
+        <hr>
+
+        <p>
+            Detailed breakdown of annual fees for the academic session:
+        </p>
+
+        <table>
+            <tr>
+                <th>Grade / Wing</th>
+                <th>Admission Fee (One-Time)</th>
+                <th>Tuition Fee (Per Term)</th>
+                <th>Activity & Lab Fee</th>
+            </tr>
+
+            <tr>
+                <td><b>Pre-Primary (SOS Cubs)</b></td>
+                <td>₹10,000</td>
+                <td>₹12,500</td>
+                <td>₹3,000</td>
+            </tr>
+
+            <tr>
+                <td><b>Primary Wing (Grade I - V)</b></td>
+                <td>₹15,000</td>
+                <td>₹16,000</td>
+                <td>₹4,500</td>
+            </tr>
+
+            <tr>
+                <td><b>Secondary Wing (Grade VI - X)</b></td>
+                <td>₹15,000</td>
+                <td>₹20,000</td>
+                <td>₹6,000</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Contact Details -->
+    <section id="contact">
+        <h2>Contact Details</h2>
+        <hr>
+
+        <h3>Address</h3>
+        <p>
+            School of Scholars Campus,<br>
+            Civil Lines, Nagpur, Maharashtra
+        </p>
+
+        <h3>Phone</h3>
+        <p>+91 712 255 0101</p>
+        <p>+91 98765 43210</p>
+
+        <h3>Email & Web</h3>
+        <p>admissions@schoolofscholars.edu.in</p>
+        <p>www.schoolofscholars.edu.in</p>
+    </section>
+
+</div>
+
+</body>
+</html>
